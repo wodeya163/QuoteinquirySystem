@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Quoteinquiry.BLL/Quoteinquiry.BLL.csproj" Id="822366ac-4c07-4971-b925-b576361d3da8" />
+  <Project Path="Quoteinquiry.Common/Quoteinquiry.Common.csproj" Id="9b90a914-7cde-40d0-b278-f86fa491dc7b" />
+  <Project Path="Quoteinquiry.DAL/Quoteinquiry.DAL.csproj" Id="f05abb1b-3e77-4e76-a958-a80e2200e731" />
+  <Project Path="Quoteinquiry.Models/Quoteinquiry.Models.csproj" Id="287da01d-df44-41ce-adde-8de8fe94df99" />
+  <Project Path="供应商报价查询管理系统/供应商报价查询管理系统.csproj" Id="351e8627-e0bf-4a16-bbcc-ae670b52ad67" />
+</Solution>
